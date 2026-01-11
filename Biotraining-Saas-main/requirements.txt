@@ -1,0 +1,9 @@
+flet
+pydantic
+sqlalchemy
+psycopg2-binary
+redis
+python-dotenv
+bcrypt
+requests
+gunicorn
